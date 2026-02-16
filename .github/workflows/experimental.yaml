@@ -20,7 +20,7 @@ on:
   push:
     tags:       
       - '*experimental*'
-    branches-ignore: '*'
+    branches-ignore: ['*']
 
 permissions:
   contents: write
